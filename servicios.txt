@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <meta name="description" content="Medcity - Medical Healthcare HTML5 Template">
+  <link href="assets/images/favicon/favicon.png" rel="icon">
+ <title>SitoCSM  Salud Mental</title>
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Roboto:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
+  <link rel="stylesheet" href="assets/css/libraries.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+.btn-whatsapp {
+       display:block;
+       width:70px;
+       height:140px;
+       color:#fff;
+       position: fixed;
+       right:20px;
+       bottom:20px;
+       border-radius:50%;
+       line-height:80px;
+       text-align:center;
+       z-index:999;
+}                          
+</style>
+</head>
+
+<body>
+<div class="btn-whatsapp">
+<a href="https://api.whatsapp.com/send?phone=524774497695 " target="_blank">
+<img src="http://s2.accesoperu.com/logos/btn_whatsapp.png" alt="">
+</a>
+</div>
+  <div class="wrapper">
+    <div class="preloader">
+      <div class="loading"><span></span><span></span><span></span><span></span></div>
+    </div><!-- /.preloader -->
+
+    <!-- =========================
+        Header
+    =========================== -->
+    <header class="header header-layout1">
+      <div class="header-topbar">
+        <div class="container-fluid">
+          <div class="row align-items-center">
+            <div class="col-12">
+              <div class="d-flex align-items-center justify-content-between">
+                <ul class="contact__list d-flex flex-wrap align-items-center list-unstyled mb-0">
+                  <li>
+                    <button class="miniPopup-emergency-trigger" type="button">24/7 Llámanos</button>
+                    <div id="miniPopup-emergency" class="miniPopup miniPopup-emergency text-center">
+                      <div class="emergency__icon">
+                        <i class="icon-call3"></i>
+                      </div>
+                      <a href="tel:+524774497695" class="phone__number">
+                        <i class="icon-phone"></i> <span>477 4497 695</span>
+                     
+                    </div><!-- /.miniPopup-emergency -->
+                  </li>
+                  <li>
+                    <i class="icon-phone"></i><a href="tel:+5565454117">Llámanos: (477) 4497 695</a>
+                  </li>
+                  <li>
+                     <i class="icon-location"></i><a>Hospital Aranda de la Parra, León Gto.</a>
+                  </li>
+                  <li>
+                    <i class="icon-clock"></i><a>Lun - Sab: 9:00 am - 7:00 pm</a>
+                  </li>
+                </ul><!-- /.contact__list -->
+                <div class="d-flex">
+                  <ul class="social-icons list-unstyled mb-0 mr-30">
+                    <li><a href="https://www.facebook.com/SitocSM-102991079099119"><i class="fab fa-facebook-f"></i></a></li>
+                   
+                  </ul><!-- /.social-icons -->
+                  
+                </div>
+              </div>
+            </div><!-- /.col-12 -->
+          </div><!-- /.row -->
+        </div><!-- /.container -->
+      </div><!-- /.header-top -->
+      <nav class="navbar navbar-expand-lg sticky-navbar">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">
+            <img src="assets/images/logo/logo-light.png" class="logo-light" alt="logo">
+            <img src="assets/images/logo/logo-dark.png" class="logo-dark" alt="logo">          </a>
+          <button class="navbar-toggler" type="button">
+            <span class="menu-lines"><span></span></span>          </button>
+          <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ml-auto">
+              
+             
+             
+             <li class="nav__item">
+                <a href="https://www.sitocsm.com" class="nav__item-link">Inicio</a>              </li><!-- /.nav-item -->
+            
+			 <li class="nav__item">
+                <a href="quienessomos.html" class="nav__item-link">Quienes Somos</a>              </li><!-- /.nav-item -->
+             <li class="nav__item">
+                <a href="servicios.html" class="nav__item-link">Servicios</a>              </li><!-- /.nav-item -->
+				
+				 <li class="nav__item">
+                <a href="blog.html" class="nav__item-link">Blog</a>              </li><!-- /.nav-item -->
+				
+				<li class="nav__item">
+                <a href="estimulacionmagnetica.html" class="nav__item-link">Estimulación Magnética</a>              </li><!-- /.nav-item -->
+				
+				
+            
+			
+            
+             <li class="nav__item">
+                <a href="contacto.html" class="nav__item-link">Contacto</a>              </li><!-- /.nav-item -->
+            </ul><!-- /.navbar-nav -->
+            <button class="close-mobile-menu d-block d-lg-none"><i class="fas fa-times"></i></button>
+          </div><!-- /.navbar-collapse -->
+         
+        </div><!-- /.container -->
+      </nav><!-- /.navabr -->
+    </header><!-- /.Header -->
+    <!-- ========================
+       page title 
+    =========================== -->
+    <section class="page-title page-title-layout2 bg-overlay text-center pb-0">
+      <div class="bg-img"><img src="assets/images/page-titles/3.jpg" alt="background"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
+            <div class="pagetitle__icon">
+              <i class="icon-microscope"></i>
+            </div>
+            <h1 class="pagetitle__heading">Servicios</h1>
+            <p class="pagetitle__desc mb-30">
+            </p>
+            <a href="#content" class="scroll-down"><i class="fas fa-long-arrow-alt-down"></i></a>
+          </div><!-- /.col-xl-8 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.page-title -->
+
+    <section id="content" class=" pb-80">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-8">
+		  <div class="widget widget-services">
+                <h5 class="widget__title">Servicios:</h5>
+ 
+           <div class="widget-content">
+                  <ul class="list-unstyled mb-0">
+                    <li><a><span>Valoración del desarrollo normal</span></a></li>
+                    <li><a><span>Valoración del examen mental</span></a></li>
+                    <li><a><span>Diagnóstico de trastornos Mentales</span></a></li>
+					<li><a><span>Consulta psiquiátrica</span></a></li>
+					<li><a><span>Tratamiento: Psicofarmacológico y Psicoterapia</span></a></li>
+                    <li><a><span>Orientación en salud mental</span></a></li>
+                   
+                    <li><a><span>Psicofarmacológico</span></a></li>
+					<li><a><span>Psicoterapéutica</span></a></li>
+					<li><a><span>Estimulación Magnética Transcraneal</span></a></li>
+					<li><a><span>Circulo de Seguridad para padres COSP (programada de crianza basado en el apego)
+grupal o individual 
+</span></a></li>
+					<li><a><span>Investigación</span></a></li>
+					<li><a><span>Cursos académicos para público en general</span></a></li>
+					
+					
+					
+                  </ul>
+                </div><!-- /.widget-content -->
+			  </div>
+			
+
+         
+            <div class="fancybox-layout1">
+              <div class="row">
+                <div class="col-sm-6">
+                  <!-- fancybox item #1 -->
+                  
+                </div><!-- /.col-sm-6 -->
+                <div class="col-sm-6">
+                  <!-- fancybox item #2 -->
+                 
+                </div><!-- /.col-sm-6 -->
+                <div class="col-sm-6">
+                  <!-- fancybox item #3 -->
+                  
+                </div><!-- /.col-sm-6 -->
+                <div class="col-sm-6">
+                  <!-- fancybox item #4 -->
+                 
+                </div><!-- /.col-sm-6 -->
+              </div><!-- /.row -->
+            </div><!-- /.fancybox-layout1 -->
+            
+          
+            <div class="row">
+              <div class="collg-12 col-md-6">
+                
+              </div><!-- /.col-md-6 -->
+              <div class="collg-12 col-md-6">
+               
+              </div><!-- /.col-md-6 -->
+            </div><!-- /.row -->
+					
+            <!-- ======================
+                 Team
+             ========================= -->
+          
+          </div><!-- /.col-lg-8 -->
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <aside class="sidebar has-marign-left sticky-top">
+              <!-- /.widget-services -->
+              <div class="widget widget-help bg-overlay bg-overlay-secondary-gradient">
+                <div class="bg-img"><img src="assets/images/banners/5.jpg" alt="background"></div>
+                <div class="widget-content">
+                  <div class="widget__icon">
+                    <i class="icon-call3"></i>
+                  </div>
+                  <h4 class="widget__title">Consultas</h4>
+                  <p class="widget__desc">Para más información o reservar una consulta favor de llamarnos , con gusto lo atenderemos.
+                  </p>
+                  <a href="tel:+524774497695" class="phone__number">
+                    <i class="icon-phone"></i> <span>477 4497 695</span>
+                  </a>
+                </div><!-- /.widget-content -->
+              </div><!-- /.widget-help -->
+              
+              
+            </aside><!-- /.sidebar -->
+          </div><!-- /.col-lg-4 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section>
+	
+	
+	
+	
+	  <section class="page-title page-title-layout5">
+      <div class="bg-img"><img src="assets/images/backgrounds/6.jpg" alt="background"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-12 d-flex justify-content-between flex-wrap align-items-center">
+            <h1 class="pagetitle__heading my-3">PREGUNTAS Y RESPUESTAS</h1>
+            
+          </div><!-- /.col-12 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.page-title -->
+
+    <!-- ======================
+       FAQ
+    ========================= -->
+    <section class="faq pt-120 pb-70">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-12 col-md-12 col-lg-4">
+            <aside class="sidebar has-marign-right">
+              
+               
+                
+              <div class="widget widget-schedule">
+                <div class="widget-content">
+                  <div class="widget__icon">
+                    <i class="icon-charity2"></i>
+                  </div>
+                  <h4 class="widget__title">Horarios de Trabajo</h4>
+                  <ul class="time__list list-unstyled mb-0">
+                    <li><span>Lunes - Viernes</span><span>9.00 - 7:00 pm</span></li>
+                    <li><span>Sábado</span><span>9.00 - 7:00 pm</span></li>
+                    <li><span>Domingo</span><span>Cerrado</span></li>
+                  </ul>
+                </div><!-- /.widget-content -->
+              </div><!-- /.widget-schedule -->
+              
+            </aside><!-- /.sidebar -->
+          </div><!-- /.col-lg-4 -->
+          <div class="col-sm-12 col-md-12 col-lg-8" id="accordion">
+            
+            <div class="accordion-item">
+              <div class="accordion__header" data-toggle="collapse" data-target="#collapse1">
+                <a class="accordion__title" href="#">¿Cómo saber si lo que sucede con mi hijo es parte del desarrollo emocional normal o no?</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse1" class="collapse" data-parent="#accordion">
+                <div class="accordion__body">
+                  <p>Existen diferentes tipos de emociones todas ellas normales las cuales nos ayudan a contender con lo que ocurre en nuestro día, como adultos sabemos identificarlas y las interpretamos como “positivas o negativas” pero todas tienen una función específica. </Br>
+
+Las niñas y niños aprenden de sus padres, cuidadores o adultos con los que conviven a regularlas. </Br>
+
+Las emociones primarias o básicas son: alegría, ira, miedo, asco, tristeza, sorpresa. </Br>
+
+A lo largo de los primeros años de vida, los niños manifiestan distintos estilos emocionales al presentar temperamentos variables y a formar vínculos emocionales con sus padres o cuidadores.</Br>
+
+Es importante que como adultos aprendamos a identificar qué emociones nos cuesta más trabajo regular o nos generan mayor incomodidad. Para de esta manera poder ayudar a los pequeños a reconocerlas y regularlas. </Br></Br>
+
+<strong>ANSIEDAD:</strong> </Br></Br>
+
+Desarrollo normal y desviaciones de la ansiedad.</Br></Br>
+
+Durante la infancia es normal que los niños y niñas presenten periodos de temor o fobias específicas, como la obscuridad, los monstruos, insectos, rayos y truenos. </Br></Br>
+
+La ansiedad, es la variante humana del signo universal que alerta al organismo frente al peligro y que organiza el sistema específico de las especies y adecua situacionalmente las defensas.</Br></Br> 
+
+Es un afecto primario, que pone en marcha los mecanismos intrapsíquicos originados en ella  (la forma en la que las personas aprenden a reaccionar a situaciones de riesgo). Es un desasosiego generado por la preocupación ante lo que puede suceder, la inquietud o aprensión ante un posible acontecimiento futuro.</Br></Br>
+
+Es muy común tomar los extremos sobre ésta emoción que presentan las niñas,  niños y adolescentes:</Br>
+Normalizando o pasando por alto la ansiedad:  “ya aprenderá”,  “es parte de la edad”,  “con el tiempo se quitará”, “pasada la adolescencia curará”.</Br>
+Mientras que en el otro extremo se considera negativa: “tiene una personalidad débil”, “está muy enfermo”, “que desgracia, desde pequeño está sufriendo”.</Br></Br>
+
+<strong>La ansiedad tiene funciones de:</strong></Br>
+● Contrarrestar esperanzas extravagantes o exageradas. </Br>
+● Hacernos cautelosos y vigilantes.</Br>
+● Impedir el desarrollo del exceso de confianza.</Br></Br>
+
+El miedo es un estado emocional generado por situaciones inesperadas que con frecuencia paraliza las defensas, movilizando la actividad mental de las personas. </Br>
+Puesto que se trata de una emoción en la que se mezcla el temor con las habilidades individuales puede inspirar a las personas a generar respuestas psicológicas o conductuales sorprendentes que van más allá de la comprensión del suceso. </Br>
+
+Sólo un experto en desarrollo podrá indicar el estado de gravedad o la normalidad de la ansiedad, que no debe ser confundida con el temor o fobias en la infancia.</Br>
+</p>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+            <div class="accordion-item">
+              <div class="accordion__header" data-toggle="collapse" data-target="#collapse2">
+                <a class="accordion__title" href="#">¿Cómo reconozco si tengo un problema de salud mental?</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse2" class="collapse" data-parent="#accordion">
+                <div class="accordion__body">
+                  <p>Cuando tengo cambios de comportamiento o del estado de ánimo que persisten, a veces sin motivo aparente.
+ Por ejemplo si me siento triste, enojado o apático la mayor parte del día por más de dos semanas.</Br></Br>
+Cuando los síntomas comienzan a afectar la esfera social, laboral, académica o familiar.</Br></Br>
+Cuando el estado de ánimo interfiere con mis patrones de sueño, alimentación, actividad física y con mis deseos de hacer las cosas que me gustan; o ya no disfruto lo que antes sí disfrutaba.</Br></Br>
+Cuando mi capacidad de juicio y de tomar decisiones se ve afectada, o si alguno de mis sentidos presenta alteraciones o distorsiones de la realidad.</Br></Br>
+ Por ejemplo veo o escucho cosas que nadie más percibe.</Br></Br>
+Cuando los síntomas causen pensamientos o conductas de riesgo para mí o para los demás.</Br></Br>
+Por ejemplo deseos de hacerme daño o hacerle daño a otros, querer morir o practicarme autolesiones, planes o ideación suicida o de violencia hacia otros.</Br></Br>
+Cuando utilizo sustancias psicoactivas para sentirme mejor como  alcohol, tabaco y otras “recreativas” que causan riesgo para mi salud.
+</p>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+			
+			<div class="accordion-item">
+              <div class="accordion__header" data-toggle="collapse" data-target="#collapse3">
+                <a class="accordion__title" href="#">¿Puede un médico general o familiar tratar los trastornos de salud mental?</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse3" class="collapse" data-parent="#accordion">
+                <div class="accordion__body">
+                  <p>Sí, su función es poder investigar y detectar esos trastornos en forma temprana (o tardía) mediante la elaboración de un adecuado interrogatorio e historia clínica,
+realizar un diagnóstico apropiado e incluso comenzar el tratamiento y darle seguimiento; reconociendo en qué casos es necesario derivar al paciente al psiquiatra.</Br></Br>
+Otra de sus responsabilidades es educar a los pacientes acerca de lo importante que es la salud mental tanto como la física,  eliminando así los prejuicios que siempre han existido. De esta forma pueden vencer la resistencia del paciente a recibir un tratamiento.</Br></Br>
+Siempre es bueno que los médicos sepan reconocer sus limitaciones y derivar al especialista a sus pacientes por el bien de su salud. 
+</p>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+			
+			<div class="accordion-item">
+              <div class="accordion__header" data-toggle="collapse" data-target="#collapse4">
+                <a class="accordion__title" href="#">¿Qué es un trastorno mental grave?</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse4" class="collapse" data-parent="#accordion">
+                <div class="accordion__body">
+                  <p>Un trastorno mental grave se define como un padecimiento mental de duración prolongada que conlleva un grado variable de discapacidad y disfunción social; que puede progresar, recaer y volverse crónico.</Br></Br>
+ 
+Puede definirse por el tipo de <strong>diagnóstico, la duración de la enfermedad y el tratamiento, y la presencia de discapacidad.</strong></Br></Br>
+ 
+Los <strong>diagnósticos</strong> que se definen de esta forma son:</Br>
+• los trastornos psicóticos (es decir aquellos donde encontramos alteraciones en la percepción de la realidad) cómo la esquizofrenia y los trastornos delirantes.</Br>
+• Trastornos afectivos o del humor graves cómo, el trastorno bipolar, el episodio depresivo con síntomas psicóticos, el episodio depresivo grave, crónico y/o recurrente.</Br></Br>
+
+Cuando hablamos de <strong>duración de la enfermedad</strong> nos referimos a aquellas  que persisten por mas de dos años sin mejoría; a pesar del adecuado tratamiento y seguimiento, y apego al mismo por parte del paciente.</Br></Br>
+ 
+La presencia de <strong>discapacidad</strong> se refiere a la existencia de disfunción global moderada o severa que afecta el trabajo, la vida social y/o familiar.</p>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+			
+			<div class="accordion-item">
+              <div class="accordion__header" data-toggle="collapse" data-target="#collapse5">
+                <a class="accordion__title" href="#">¿En qué casos de trastornos mentales se debe derivar al especialista?</a>
+              </div><!-- /.accordion-item-header -->
+              <div id="collapse5" class="collapse" data-parent="#accordion">
+                <div class="accordion__body">
+                  <p>*Aquellos que comienzan en la infancia o adolescencia principalmente para diagnóstico.</Br></Br>
+*Trastornos del neurodesarrollo como:</Br>
+Trastorno por déficit de atención e hiperactividad</Br>
+Trastorno del espectro autista</Br>
+Discapacidad intelectual con problemas de conducta</Br>
+Trastornos de conducta (trastorno oposicionista desafiante y trastorno disocial)</Br></Br>
+ 
+*Aquellos trastornos leves o moderados que posterior a un ciclo de tratamiento no responden al mismo.</Br>
+*Cuando nos encontremos frente a un trastorno mental grave o tengamos sospecha de él.</Br></Br>
+ 
+**Recordar que todos los trastornos mentales tienen un mejor pronóstico cuando se acompañan de un proceso terapéutico y/o farmacológico sin importar su gravedad.
+</p>
+                </div><!-- /.accordion-item-body -->
+              </div>
+            </div><!-- /.accordion-item -->
+            
+           
+            </div><!-- /.accordion-item -->
+          </div><!-- /.col-lg-8 -->
+        </div><!-- /.row -->
+      </div><!-- /.container -->
+    </section><!-- /.FAQ -->
+
+    <!-- ========================
+      Footer
+    ========================== -->
+   <footer class="footer">
+      <div class="footer-primary">
+        <div class="container">
+          <div class="row">
+            <div class="col-sm-12 col-md-12 col-lg-3">
+              <div class="footer-widget-about">
+                <img src="assets/images/logo/logo-light.png" alt="logo" class="mb-30">
+                <p class="color-gray">Un equipo de profesionistas en Salud Mental, expertos en desarrollo, especializados en niños, adolescentes y adultos, capacitados para atender diversos trastornos mentales a lo largo de la vida.
+                </p>
+                
+              </div><!-- /.footer-widget__content -->
+            </div><!-- /.col-xl-2 -->
+            <div class="col-sm-6 col-md-6 col-lg-2 offset-lg-1">
+              <div class="footer-widget-nav">
+               
+                
+              </div><!-- /.footer-widget__content -->
+            </div><!-- /.col-lg-2 -->
+            <div class="col-sm-6 col-md-6 col-lg-2">
+              <div class="footer-widget-nav">
+                <h6 class="footer-widget__title">Sitio</h6>
+                <nav>
+                  <ul class="list-unstyled">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="quienessomos.html">Quienes Somos</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="preguntas.html">Preguntas</a></li>
+                    <li><a href="contacto.html">Contáctanos</a></li>
+                  </ul>
+                </nav>
+              </div><!-- /.footer-widget__content -->
+            </div><!-- /.col-lg-2 -->
+            <div class="col-sm-12 col-md-6 col-lg-4">
+              <div class="footer-widget-contact">
+                <h6 class="footer-widget__title color-heading">Contáctanos</h6>
+                <ul class="contact-list list-unstyled">
+                  <li>Si usted tiene alguna pregunta en la que lo podamos ayudar, con gusto lo atenderemos</li>
+                  <li>
+                    <a href="tel:01061245741" class="phone__number">
+                      <i class="icon-phone"></i> <span>(477) 4497 695</span>                    </a>                  </li>
+                  <li class="color-body">Hidalgo 329,TP 23, Centro, C.P. 37000 León, Gto México</li>
+                </ul>
+                <div class="d-flex align-items-center">
+                  <a href="https://www.facebook.com/SitocSM-102991079099119" class="btn btn__primary btn__link mr-30">
+                    <i class="icon-arrow-right"></i> <span>Síguenos en Redes</span>                  </a>
+                  <ul class="social-icons list-unstyled mb-0">
+                    <li><a href="https://www.facebook.com/SitocSM-102991079099119"><i class="fab fa-facebook-f"></i></a></li>
+                  
+                  </ul><!-- /.social-icons -->
+                </div>
+              </div>
+              <!-- /.footer-widget__content -->
+            </div><!-- /.col-lg-2 -->
+          </div><!-- /.row -->
+        </div><!-- /.container -->
+      </div><!-- /.footer-primary -->
+      <div class="footer-secondary">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              <span class="fz-14">&copy; SitocSM 2022, All Rights Reserved.</span>
+                        </div><!-- /.col-lg-6 -->
+            <div class="col-sm-12 col-md-6 col-lg-6">
+              
+            </div><!-- /.col-lg-6 -->
+          </div><!-- /.row -->
+        </div><!-- /.container -->
+      </div>
+      <!-- /.footer-secondary -->
+    </footer><!-- /.Footer -->
+    <button id="scrollTopBtn"><i class="fas fa-long-arrow-alt-up"></i></button>
+  </div><!-- /.wrapper -->
+
+  <script src="assets/js/jquery-3.5.1.min.js"></script>
+  <script src="assets/js/plugins.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

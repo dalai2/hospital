@@ -11,18 +11,24 @@ export default function EstimulacionMagneticaPage() {
   return (
     <main>
       {/* Page Title */}
-      <section className="page-title page-title-layout2 bg-overlay text-center pb-0 relative h-[400px] flex items-center">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/80 to-primary-dark/80"></div>
+      <section className="page-title page-title-layout2 text-center pb-0 relative h-[400px] flex items-center">
+        <Image
+          src="/assets/images/page-titles/3.jpg"
+          alt="Estimulación Magnética Background"
+          fill
+          priority
+        />
+        <div className="absolute inset-0 from-primary/80 to-primary-dark/80"></div>
         <div className="container mx-auto px-4 relative z-10">
           <div className="row">
             <div className="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
-              <div className="pagetitle__icon text-white text-6xl mb-4">
+              <div className="pagetitle__icon text-white text-6xl mb-4 flex justify-center items-center">
                 <FaBrain />
               </div>
               <h1 className="pagetitle__heading text-4xl lg:text-5xl font-bold text-white mb-4">
                 La Estimulación Magnética
               </h1>
-              <p className="pagetitle__desc text-xl text-white mb-8">
+              <p className="pagetitle__desc text-white mb-8">
                 Transcraneal y la Depresión
               </p>
             </div>
@@ -43,7 +49,7 @@ export default function EstimulacionMagneticaPage() {
 
               <div className="text-center mb-8">
                 <Image
-                  src="https://via.placeholder.com/800x400/0ea5e9/ffffff?text=Estimulación+Magnética"
+                  src="/assets/images/about/2.jpg"
                   alt="Estimulación Magnética"
                   width={800}
                   height={400}
@@ -75,7 +81,7 @@ export default function EstimulacionMagneticaPage() {
 
                 <div className="text-center mb-8">
                   <Image
-                    src="https://via.placeholder.com/800x400/10b981/ffffff?text=Depresión"
+                    src="/assets/images/banners/7b.jpg"
                     alt="Depresión"
                     width={800}
                     height={400}
@@ -97,7 +103,7 @@ export default function EstimulacionMagneticaPage() {
 
                 <div className="text-center mb-8">
                   <Image
-                    src="https://via.placeholder.com/800x400/8b5cf6/ffffff?text=Tratamiento+TMS"
+                    src="/assets/images/banners/7.jpg"
                     alt="Tratamiento TMS"
                     width={800}
                     height={400}
@@ -131,11 +137,13 @@ export default function EstimulacionMagneticaPage() {
       </section>
 
       {/* Applications Section */}
-      <section className="features-layout2 pt-20 pb-20 bg-gradient-to-r from-primary to-primary-dark relative">
-        <div className="absolute inset-0 bg-black/20"></div>
+      <section className="features-layout2 pt-20 pb-20 relative" style={{ backgroundColor: 'rgba(33, 205, 192, 0.85)' }}>
         <div className="container mx-auto px-4 relative z-10">
           <div className="row mb-12">
-            <div className="col-sm-12 col-md-12 col-lg-8 offset-lg-1">
+            <div className="col-sm-12 col-md-6 col-lg-6">
+              {/* Empty container on the left */}
+            </div>
+            <div className="col-sm-12 col-md-6 col-lg-6">
               <div className="heading__layout2 mb-12">
                 <div className="flex items-center justify-center mb-8">
                   <div className="heading__icon text-white text-5xl">
@@ -152,43 +160,43 @@ export default function EstimulacionMagneticaPage() {
             </div>
           </div>
           <div className="row">
-            <div className="col-sm-6 col-md-6 col-lg-3 mb-6">
-              <div className="feature-item text-center">
+            <div className="col-lg-3 col-md-3 col-sm-6 mb-6">
+              <div className="feature-item text-center bg-white rounded-lg shadow-md p-3">
                 <div className="feature__content">
-                  <div className="feature__icon text-white text-5xl mb-4">
+                  <div className="feature__icon text-primary text-5xl mb-4 flex justify-center items-center">
                     <FaHeart />
                   </div>
-                  <h4 className="feature__title text-white text-xl font-semibold">Depresión</h4>
+                  <h4 className="feature__title text-gray-800 text-xl font-semibold">Depresión</h4>
                 </div>
               </div>
             </div>
-            <div className="col-sm-6 col-md-6 col-lg-3 mb-6">
-              <div className="feature-item text-center">
+            <div className="col-lg-3 col-md-3 col-sm-6 mb-6">
+              <div className="feature-item text-center bg-white rounded-lg shadow-md p-3">
                 <div className="feature__content">
-                  <div className="feature__icon text-white text-5xl mb-4">
+                  <div className="feature__icon text-primary text-5xl mb-4 flex justify-center items-center">
                     <FaUserMd />
                   </div>
-                  <h4 className="feature__title text-white text-xl font-semibold">Estrés postraumático</h4>
+                  <h4 className="feature__title text-gray-800 text-xl font-semibold">Estrés postraumático</h4>
                 </div>
               </div>
             </div>
-            <div className="col-sm-6 col-md-6 col-lg-3 mb-6">
-              <div className="feature-item text-center">
+            <div className="col-lg-3 col-md-3 col-sm-6 mb-6">
+              <div className="feature-item text-center bg-white rounded-lg shadow-md p-3">
                 <div className="feature__content">
-                  <div className="feature__icon text-white text-5xl mb-4">
+                  <div className="feature__icon text-primary text-5xl mb-4 flex justify-center items-center">
                     <FaAmbulance />
                   </div>
-                  <h4 className="feature__title text-white text-xl font-semibold">Trastorno Obsesivo-Compulsivo</h4>
+                  <h4 className="feature__title text-gray-800 text-xl font-semibold">Trastorno Obsesivo-Compulsivo</h4>
                 </div>
               </div>
             </div>
-            <div className="col-sm-6 col-md-6 col-lg-3 mb-6">
-              <div className="feature-item text-center">
+            <div className="col-lg-3 col-md-3 col-sm-6 mb-6">
+              <div className="feature-item text-center bg-white rounded-lg shadow-md p-3">
                 <div className="feature__content">
-                  <div className="feature__icon text-white text-5xl mb-4">
+                  <div className="feature__icon text-primary text-5xl mb-4 flex justify-center items-center">
                     <FaPills />
                   </div>
-                  <h4 className="feature__title text-white text-xl font-semibold">Otros...</h4>
+                  <h4 className="feature__title text-gray-800 text-xl font-semibold">Otros...</h4>
                 </div>
               </div>
             </div>

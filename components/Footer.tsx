@@ -16,7 +16,7 @@ export default function Footer() {
                   alt="SitoCSM Logo"
                   width={150}
                   height={50}
-                  className="mb-8"
+                  className="mb-8 w-auto h-auto"
                 />
                 <p className="mb-4">
                   Un equipo de profesionistas en Salud Mental, expertos en desarrollo, especializados en niños, adolescentes y adultos, capacitados para atender diversos trastornos mentales a lo largo de la vida.

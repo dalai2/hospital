@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { FaPhone, FaCheckCircle } from "react-icons/fa";
+import Image from "next/image";
+import { FaPhone, FaCheckCircle, FaLongArrowAltDown } from "react-icons/fa";
 import { FAQItem } from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
@@ -119,14 +120,32 @@ export default function ServiciosPage() {
   return (
     <main>
       {/* Page Title */}
-      <section className="page-title page-title-layout2 bg-overlay text-center pb-0 relative h-[400px] flex items-center">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/80 to-primary-dark/80"></div>
-        <div className="container mx-auto px-4 relative z-10">
+      <section
+        className="page-title page-title-layout2 text-center pb-0 relative"
+        style={{ marginTop: '200px', minHeight: '400px' }}
+      >
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/assets/images/banners/5.jpg"
+            alt="Servicios background"
+            fill
+            className="object-cover"
+            priority
+          />
+        </div>
+        <div className="container relative z-10">
           <div className="row">
             <div className="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
-              <h1 className="pagetitle__heading text-4xl lg:text-5xl font-bold text-white mb-4">
-                Servicios
-              </h1>
+              <div className="pagetitle__icon">
+                <i className="icon-microscope"></i>
+              </div>
+              <h1 className="pagetitle__heading" style={{ color: '#ffffff', textShadow: '2px 2px 4px rgba(0,0,0,0.8)' }}>Servicios</h1>
+              <p className="pagetitle__desc mb-30" style={{ color: '#ffffff', textShadow: '1px 1px 2px rgba(0,0,0,0.8)' }}></p>
+              <div className="flex justify-center mt-8">
+                <a href="#content" className="scroll-down inline-flex items-center justify-center w-16 h-16 bg-white rounded-full text-green-600 hover:bg-green-100 transition-all shadow-lg">
+                  <FaLongArrowAltDown className="text-2xl" />
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -142,9 +161,8 @@ export default function ServiciosPage() {
                 <div className="widget-content">
                   <ul className="list-none mb-0 space-y-3">
                     {services.map((service, index) => (
-                      <li key={index} className="flex items-start gap-3">
-                        <FaCheckCircle className="text-primary text-xl mt-1 flex-shrink-0" />
-                        <span className="text-gray-700">{service}</span>
+                      <li key={index} className="text-gray-700">
+                        {service}
                       </li>
                     ))}
                   </ul>
@@ -154,7 +172,7 @@ export default function ServiciosPage() {
 
             {/* Sidebar */}
             <div className="col-sm-12 col-md-12 col-lg-4">
-              <aside className="sidebar sticky top-24">
+              <aside className="sidebar sticky top-48">
                 <div className="widget widget-help bg-gradient-to-br from-secondary to-secondary-dark text-white p-8 rounded-lg relative overflow-hidden">
                   <div className="absolute inset-0 bg-black/20"></div>
                   <div className="widget-content relative z-10">
@@ -180,12 +198,20 @@ export default function ServiciosPage() {
         </div>
       </section>
 
-      {/* FAQ Section */}
-      <section className="page-title page-title-layout5 bg-gray-100 py-12">
-        <div className="container mx-auto px-4">
-          <div className="row">
+      {/* FAQ Title Section */}
+      <section className="page-title page-title-layout5 py-12 relative" style={{ minHeight: '300px' }}>
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/assets/images/backgrounds/6.jpg"
+            alt="FAQ background"
+            fill
+            className="object-cover"
+          />
+        </div>
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="row justify-center">
             <div className="col-12">
-              <h1 className="pagetitle__heading text-3xl font-bold text-gray-800 text-center">
+              <h1 className="pagetitle__heading text-5xl font-bold text-white text-left ml-16">
                 PREGUNTAS Y RESPUESTAS
               </h1>
             </div>
@@ -193,7 +219,8 @@ export default function ServiciosPage() {
         </div>
       </section>
 
-      <section className="faq pt-12 pb-16">
+      {/* FAQ Content Section */}
+      <section className="faq py-16">
         <div className="container mx-auto px-4">
           <div className="row">
             <div className="col-sm-12 col-md-12 col-lg-4 mb-8 lg:mb-0">

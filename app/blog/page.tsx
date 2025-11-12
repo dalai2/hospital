@@ -16,7 +16,7 @@ const blogPosts = [
     date: "Jan 30, 2022",
     author: "Martin King",
     category: "Mental Health",
-    image: "https://via.placeholder.com/400x250/0ea5e9/ffffff?text=Mental+Health",
+    image: "/assets/images/grid/1.jpg",
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const blogPosts = [
     date: "Jan 30, 2022",
     author: "John Ezak",
     categories: ["Infectious", "Tips"],
-    image: "https://via.placeholder.com/400x250/10b981/ffffff?text=Health+Tips",
+    image: "/assets/images/grid/1.jpg",
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const blogPosts = [
     date: "Jan 28, 2022",
     author: "Saul Wade",
     categories: ["Life Style", "Nutrition"],
-    image: "https://via.placeholder.com/400x250/8b5cf6/ffffff?text=Nutrition",
+    image: "/assets/images/grid/1.jpg",
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ const blogPosts = [
     date: "Jan 30, 2022",
     author: "Mark Ezak",
     categories: ["Disease", "Flu"],
-    image: "https://via.placeholder.com/400x250/f59e0b/ffffff?text=Disease",
+    image: "/assets/images/grid/1.jpg",
   },
   {
     id: 5,
@@ -52,7 +52,7 @@ const blogPosts = [
     date: "Jan 30, 2022",
     author: "Martin King",
     categories: ["Mental Health", "Sales"],
-    image: "https://via.placeholder.com/400x250/ef4444/ffffff?text=Summer+Health",
+    image: "/assets/images/grid/1.jpg",
   },
   {
     id: 6,
@@ -61,7 +61,7 @@ const blogPosts = [
     date: "Feb 07, 2022",
     author: "Marie Black",
     categories: ["Infectious", "Disease"],
-    image: "https://via.placeholder.com/400x250/06b6d4/ffffff?text=Treatment",
+    image: "/assets/images/grid/1.jpg",
   },
 ];
 
@@ -69,8 +69,14 @@ export default function BlogPage() {
   return (
     <main>
       {/* Page Title */}
-      <section className="page-title page-title-layout5 bg-overlay relative h-[300px] flex items-center">
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/80 to-primary-dark/80"></div>
+      <section className="page-title page-title-layout5 relative h-[300px] flex items-center">
+        <Image
+          src="/assets/images/page-titles/8.jpg"
+          alt="Blog Background"
+          fill
+          className="object-cover"
+          priority
+        />
         <div className="container mx-auto px-4 relative z-10">
           <div className="row">
             <div className="col-12">
@@ -87,7 +93,7 @@ export default function BlogPage() {
         <div className="container mx-auto px-4">
           <div className="row">
             {blogPosts.map((post) => (
-              <div key={post.id} className="col-sm-12 col-md-6 col-lg-4 mb-8">
+              <div key={post.id} className="col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-8">
                 <div className="post-item bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow overflow-hidden">
                   <div className="post__img relative h-48">
                     <Link href={`/blog/${post.id}`}>

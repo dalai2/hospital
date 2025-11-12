@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { FaPhone, FaArrowRight, FaFacebookF } from "react-icons/fa";
+import { FaPhone, FaFacebookF, FaArrowRight } from "react-icons/fa";
 
 export const metadata: Metadata = {
   title: "Quienes Somos - SitoCSM",
@@ -65,34 +65,24 @@ export default function QuienesSomosPage() {
   return (
     <main>
       {/* Page Title */}
-      <section className="page-title page-title-layout1 bg-overlay relative h-[400px] flex items-center">
-        <div className="absolute inset-0 z-0">
-          <Image
-            src="/assets/images/page-titles/1.jpg"
-            alt="SitoCSM"
-            fill
-            className="object-cover"
-            priority
-          />
-          <div className="absolute inset-0 bg-black/50 z-[1]"></div>
-        </div>
-        <div className="container mx-auto px-4 relative z-10">
+      <section
+        className="page-title page-title-layout1 bg-img"
+        style={{
+          backgroundImage: 'url("assets/images/page-titles/1.jpg")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center center'
+        }}
+      >
+        <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="row">
             <div className="col-sm-12 col-md-12 col-lg-12 col-xl-5">
-              <h1 className="pagetitle__heading text-4xl lg:text-5xl font-bold mb-4">
-                SitocSM Somos expertos en Salud Mental
-              </h1>
-              <p className="pagetitle__desc text-xl mb-8">
-                Hacemos investigación, damos capacitación y orientación en diversas áreas de la Salud
-              </p>
-              <div className="d-flex flex-wrap align-items-center gap-4">
-                <Link
-                  href="tel:+524774497695"
-                  className="btn btn__primary btn__rounded bg-white text-primary px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors inline-flex items-center gap-2"
-                >
+              <h1 className="pagetitle__heading">SitocSM  Somos <br /> expertos en Salud <br /> Mental</h1>
+              <p className="pagetitle__desc">Hacemos investigación, damos capacitación y orientación en <br /> diversas áreas de la Salud</p>
+              <div className="d-flex flex-wrap align-items-center">
+                <a href="tel:+524774497695" className="btn btn__primary btn__rounded mr-30">
                   <span>Llámanos</span>
-                  <FaArrowRight />
-                </Link>
+                  <i className="icon-arrow-right"></i>
+                </a>
               </div>
             </div>
           </div>
